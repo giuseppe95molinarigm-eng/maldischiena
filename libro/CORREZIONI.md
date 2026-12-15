@@ -46,6 +46,62 @@ Restano per scelta le immagini fatte con l'intelligenza artificiale:
 - **Farmer's carry:** i nomi delle varianti erano invertiti. Il suitcase carry è la versione con un solo peso.
 - I paragrafi molto lunghi (cervicalgia posturale, lombalgia da lavoro, strategie posturali, conclusione) sono stati divisi in paragrafi più brevi.
 
+## Revisione di Gianluca (dicembre 2026)
+
+Applicate le 101 note del PDF commentato. I numeri di pagina si riferiscono a quel PDF.
+
+**Testo**
+
+- **Nome e data:** "Dott." diventa "Dr." (frontespizio e firma) e l'anno 2026 diventa 2027.
+- **Correzioni puntuali:** "dove ha male", "svoltosi a San Marino", "Longevo", "grazie alla presenza di", "tutti questi ambiti", "più che per", "ridurre questo divario", "su cui vale la pena", "si distingue", "sono compresi", "risultano più efficaci… più ampia e varia", "sit-up o crunch", "l'esito di quella risonanza".
+- **Rettilineizzazione:** corretta sia nella didascalia sia nel titoletto dell'immagine.
+- **Vitamina D:** aggiunta la frase sull'integratore con vitamina K2.
+- **NF-kB (pag. 109):** la riga che andava a capo è stata riunita al paragrafo precedente.
+- **Sedia e postazione di lavoro:** il titoletto diventa "L'importanza della sedia" e il paragrafo sul monitor è stato tolto.
+- **Caldo e freddo:** la sezione esce dal paragrafo sul sonno e diventa un paragrafo a sé (5.7). L'indice è aggiornato.
+- **Test di forza:** il titoletto diventa "Test di forza di base" e lo squat su una gamba è sostituito dallo squat normale, con il testo dell'autore.
+- **Errori del bird dog:** ora sono nell'ordine delle foto (prima il bacino ruotato, poi la gamba troppo alta).
+- **Programmi settimanali:** un giorno per riga. Il programma del Livello 3 è diviso in due paragrafi.
+- **Conclusione:** le prime frasi sono state spostate nella pagina di apertura, come nell'Introduzione.
+
+**Immagini**
+
+- **Pag. 30, curva cervicale:** "(RETTILINIZZAZIONE)" diventa "(RETTILINEIZZAZIONE)".
+- **Pag. 32, lordosi lombari:** "anteversione" diventa "anteroversione" nei tre punti in cui compare.
+- **Pag. 31, 49, 63:** immagini rimpicciolite per ridurre gli spazi bianchi.
+- **Pag. 47:** la freccia "lombare appiattita" ora punta alla zona lombare.
+- **Pag. 50:** tolta la figura "allineamento del bacino", come richiesto.
+- **Pag. 62, scoliosi:** gli scheletri sono riordinati per curvatura crescente (scambiati il 2° con il 3° e il 4° con il 5°), mantenendo il colore di ogni colonna.
+- **Pag. 81:** tolta la foto della postazione di lavoro.
+- **Pag. 89:** tolto il cerchio in basso.
+- **Pag. 102-103:** le liste e gli avvisi contenuti nelle immagini sono ora testo del libro, a grandezza leggibile. Nelle immagini restano solo foto e disegni.
+- **Pag. 135-140, esercizi del Livello 3:** tolta la prima striscia. La sequenza da 1 a 5 è sotto "Come", su due righe e più grande, e le varianti sono sotto il paragrafo relativo.
+- **Pag. 144, foam roller:** tenuti solo la foto con benefici e principi, più grande, e gli esempi di utilizzo, più grandi.
+- **Infografiche IA del capitolo 8:** tolte quelle del trasverso, del ponte glutei, del gatto-cammello e dei test di forza.
+
+**Foto dell'autore**
+
+- **Ritagli:** tutte le foto sono state ritagliate di nuovo partendo dalla posizione del corpo, quindi senza tagliare mani, piedi o ginocchia e con meno pavimento e muro.
+- **Posizione:** ogni foto sta subito sotto il paragrafo che descrive (Come, Errori comuni, Progressione, Versione facilitata…).
+- **Flessori dell'anca:** invertite le prime due foto.
+- **Superman:** per la versione swimming è stata usata la foto "PAG 84 SUPERMAN(2)".
+
+**Foto ancora da ricevere**
+
+Le foto che seguono vengono dal drive, che non è accessibile da qui: vanno caricate nel repository.
+
+- pagina 77, in posizione supina
+- pagina 77, espirazione e contrazione del trasverso dell'addome
+- ponte glutei base (esercizio 2 e test di forza)
+- pagina 78, ponte glutei monopodalico
+- pagina 80, gatto-cammello (3 foto)
+- squat (test di forza di base)
+
+**Non realizzato**
+
+- **Pag. 32, colonna lombare più dritta nella seconda figura:** richiederebbe di ridisegnare l'illustrazione.
+- **Pag. 62, prima colonna del tutto dritta:** stesso motivo.
+
 ## Correzioni puntuali (prima → dopo)
 
 - ~~di un'artrofia artrosica~~ → di un osteofita artrosico
@@ -145,3 +201,17 @@ Restano per scelta le immagini fatte con l'intelligenza artificiale:
 - ~~Dove arrivano le mani? Alle cosce (mobilità ridotta), alle ginocchia (mobilità nella norma), sotto le ginocchia (mobilità buona)?~~ → Dove arrivano le mani? Alle cosce (mobilità ridotta), alle ginocchia (mobilità nella norma), sotto le ginocchia o fino alle punte dei piedi (mobilità buona)?
 - ~~Estensione: in piedi, con le mani sui fianchi, inclina dolcemente la colonna all'indietro. Senti rigidità? Dolore? Limitazione? Nota dove si concentra la sensazione.~~ → Estensione: sdraiati a pancia in giù con le mani sotto le spalle e solleva il busto distendendo le braccia, mantenendo il bacino appoggiato a terra. Riesci a distendere completamente i gomiti? Senti rigidità, dolore o limitazione? Nota dove si concentra la sensazione.
 - ~~Rotazione: in piedi con i piedi fissi a terra, ruota il tronco a destra e poi a sinistra. Riesci a vedere il muro dietro di te? La rotazione è simmetrica tra destra e sinistra?~~ → Rotazione: in quadrupedia, porta una mano dietro la testa e ruota il busto portando il gomito verso il soffitto, poi ripeti dall'altro lato. Il braccio arriva in linea con il soffitto? La rotazione è simmetrica tra destra e sinistra?
+- ~~prima ancora di dirmi dove fa male~~ → prima ancora di dirmi dove ha male
+- ~~su cadavere a San Marino~~ → su cadavere svoltosi a San Marino
+- ~~“LONGEVO – Performance~~ → “Longevo – Performance
+- ~~persona comune, insieme a un medico della longevità~~ → persona comune, grazie alla presenza di un medico della longevità
+- ~~troverai riferimenti a tutte queste dimensioni.~~ → troverai riferimenti a tutti questi ambiti.
+- ~~a causa del mal di schiena che per qualsiasi altra ragione~~ → a causa del mal di schiena più che per qualsiasi altra ragione
+- ~~contribuire a colmare questo divario~~ → contribuire a ridurre questo divario
+- ~~riflessioni chiave che vale la pena fermarsi a metabolizzare~~ → riflessioni chiave su cui vale la pena soffermarsi
+- ~~Una classificazione clinicamente utile distingue innanzitutto~~ → Una classificazione clinicamente utile si distingue innanzitutto
+- ~~il contesto in cui si inscrivono sia il movimento~~ → il contesto in cui sono compresi sia il movimento
+- ~~ma si integrano meglio con un'attività fisica più ampia e variata.~~ → ma risultano più efficaci se si integrano con un'attività fisica più ampia e varia.
+- ~~come i classici sit-up.~~ → come i classici sit-up o crunch.
+- ~~Forse hai scoperto che quella risonanza~~ → Forse hai scoperto che l'esito di quella risonanza
+- ~~e indicare la supplementazione appropriata.~~ → e indicare la supplementazione appropriata. Un integratore di vitamina D che contiene già anche la vitamina K2 ne rende più facile l'assorbimento.
