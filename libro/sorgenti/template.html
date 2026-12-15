@@ -152,7 +152,7 @@ p.duration span { font: 700 7.4pt Inter; letter-spacing: 1.2pt; text-transform: 
 .rx-label { display: block; font: 700 6.8pt Inter; letter-spacing: 1.6pt; text-transform: uppercase; color: #2c6aa0; margin-bottom: 0.6mm; }
 
 /* ------------------------------------------------------------ box */
-blockquote.pull { margin: 8mm 6mm 7mm; padding: 5.5mm 0 4.5mm; border-top: 0.6pt solid #b7834a; border-bottom: 0.6pt solid #b7834a;
+blockquote.pull { margin-break: keep; margin: 8mm 6mm 7mm; padding: 5.5mm 0 4.5mm; border-top: 0.6pt solid #b7834a; border-bottom: 0.6pt solid #b7834a;
                   break-inside: avoid; text-align: center; position: relative; }
 blockquote.pull::before { content: "“"; position: absolute; top: -5mm; left: 50%; margin-left: -5mm; width: 10mm; background: #fff;
                           font: 700 28pt/1 "Source Serif"; color: #b7834a; text-align: center; }
@@ -172,17 +172,35 @@ aside.case p { font-size: 9.4pt; line-height: 1.52; text-indent: 0; }
 /* ------------------------------------------------------------ figure */
 figure { margin: 6mm 0 6.5mm; break-inside: avoid; }
 figure img { width: 100%; max-height: 120mm; object-fit: contain; display: block; margin: 0 auto; }
-figure.narrow img { width: 80%; }
+figure.narrow img, figure.w80 img { width: 80%; }
+figure.w88 img { width: 88%; }
+figure.small img { width: 60%; }
+figure.panels .grid { display: block; text-align: center; font-size: 0; line-height: 0; }
+figure.panels .pn { display: inline-block; vertical-align: top; margin: 0 0.5% 1.6mm; }
+figure.panels .pn img { width: 100%; max-height: none; display: block; border: 0.4pt solid #e1e7ee; border-radius: 1mm; }
+figure.panels1 .pn { width: 99%; }
+figure.panels2 .pn { width: 48.9%; }
+figure.panels3 .pn { width: 32.2%; }
+.compare { display: flex; gap: 3mm; margin: 2mm 0 4mm; break-inside: avoid; }
+.compare .col { flex: 1; padding: 3.2mm 3.6mm; border-radius: 1.4mm; background: #eef5f1; border-top: 2pt solid #3f8a68; }
+.compare .col.ko { background: #fbf0ee; border-top-color: #b8473a; }
+.compare .col.ok .box-label { color: #3f8a68; } .compare .col.ko .box-label { color: #b8473a; }
+.compare ul { margin: 0; padding-left: 4mm; }
+.compare li { font-size: 9pt; line-height: 1.42; margin: 0 0 1.2mm; text-align: left; hyphens: auto; }
+ul.days { list-style: none; margin: 1mm 0 3mm; padding: 0; border-left: 1.6pt solid #b7834a; }
+ul.days li { padding: 0.9mm 0 0.9mm 3.4mm; text-align: left; hyphens: manual; border-bottom: 0.4pt solid #eef1f5; }
+ul.days li:last-child { border-bottom: 0; }
+ul.days .day { display: inline-block; min-width: 22mm; margin-right: 2mm; font: 700 7.6pt Inter; letter-spacing: 0.8pt; text-transform: uppercase; color: #17324f; }
 figcaption { font: 400 7.6pt/1.45 Inter; color: #5b6573; margin-top: 2.4mm; padding-top: 1.8mm; border-top: 0.4pt solid #d3dbe5;
              text-align: left; hyphens: manual; }
 .fignum { font-weight: 700; color: #2c6aa0; letter-spacing: 0.3pt; text-transform: uppercase; font-size: 6.9pt; margin-right: 2mm; }
 figure.photos .grid { display: flex; flex-wrap: wrap; gap: 2.4mm; justify-content: center; }
-figure.photos .ph { flex: 1; max-width: 39%; }
-figure.photos.n1 .ph { max-width: 36%; }
+figure.photos .ph { flex: 1; max-width: 34%; }
+figure.photos.n1 .ph { max-width: 30%; }
 figure.photos.n3 .ph { max-width: 30%; }
 figure.photos.land .ph { max-width: 49%; }
 figure.photos.land.n3 .ph { max-width: 32.6%; }
-figure.photos.land.n1 .ph { max-width: 70%; }
+figure.photos.land.n1 .ph { max-width: 52%; }
 figure.photos .ph img { width: 100%; height: auto; max-height: none; border-radius: 1mm; }
 figure.photos .ph span { display: block; font: 700 6.6pt Inter; letter-spacing: 1.2pt; text-transform: uppercase; color: #17324f;
                          margin-top: 1.4mm; text-align: center; hyphens: manual; }
@@ -204,15 +222,15 @@ p.signature { text-align: right; font: italic 10.5pt "Source Serif"; color: #173
     <div class="sub">Capire, muoversi, guarire</div>
   </div>
   <div class="bottom">
-    <div class="name">Dott. Gianluca Santambrogio</div>
+    <div class="name">Dr. Gianluca Santambrogio</div>
     <div class="role">Dottore in Scienze motorie e dello sport, osteopata e massoterapista</div>
   </div>
 </div>
 
 <div class="front colophon"><div class="inner">
   <p><strong>Mal di schiena. Capire, muoversi, guarire</strong><br>di Gianluca Santambrogio</p>
-  <p>© 2026 Gianluca Santambrogio. Tutti i diritti riservati.<br>Nessuna parte di quest’opera può essere riprodotta, archiviata o trasmessa in qualsiasi forma o con qualsiasi mezzo senza l’autorizzazione scritta dell’autore.</p>
-  <p>Prima edizione: 2026</p>
+  <p>© 2027 Gianluca Santambrogio. Tutti i diritti riservati.<br>Nessuna parte di quest’opera può essere riprodotta, archiviata o trasmessa in qualsiasi forma o con qualsiasi mezzo senza l’autorizzazione scritta dell’autore.</p>
+  <p>Prima edizione: 2027</p>
   <p>I contenuti di questo libro hanno scopo esclusivamente informativo ed educativo e non sostituiscono in alcun modo la diagnosi, la valutazione o il trattamento da parte di un medico o di un professionista sanitario qualificato. Prima di iniziare qualsiasi programma di esercizi, in presenza di dolore intenso, sintomi neurologici o altre condizioni di salute, consulta il tuo medico. L’autore declina ogni responsabilità per un uso improprio delle informazioni contenute.</p>
   <p>I casi clinici sono presentati in forma anonimizzata: nomi e dettagli sono stati modificati per tutelare la riservatezza dei pazienti.</p>
 </div></div>

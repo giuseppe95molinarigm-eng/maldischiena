@@ -109,3 +109,20 @@ FIX+=[
 ("Estensione: in piedi, con le mani sui fianchi, inclina dolcemente la colonna all'indietro. Senti rigidità? Dolore? Limitazione? Nota dove si concentra la sensazione.","Estensione: sdraiati a pancia in giù con le mani sotto le spalle e solleva il busto distendendo le braccia, mantenendo il bacino appoggiato a terra. Riesci a distendere completamente i gomiti? Senti rigidità, dolore o limitazione? Nota dove si concentra la sensazione."),
 ("Rotazione: in piedi con i piedi fissi a terra, ruota il tronco a destra e poi a sinistra. Riesci a vedere il muro dietro di te? La rotazione è simmetrica tra destra e sinistra?","Rotazione: in quadrupedia, porta una mano dietro la testa e ruota il busto portando il gomito verso il soffitto, poi ripeti dall'altro lato. Il braccio arriva in linea con il soffitto? La rotazione è simmetrica tra destra e sinistra?"),
 ]
+# --- revisione dell'autore (dicembre 2026)
+FIX+=[
+("prima ancora di dirmi dove fa male","prima ancora di dirmi dove ha male"),
+("su cadavere a San Marino","su cadavere svoltosi a San Marino"),
+("“LONGEVO – Performance","“Longevo – Performance"),
+("persona comune, insieme a un medico della longevità","persona comune, grazie alla presenza di un medico della longevità"),
+("troverai riferimenti a tutte queste dimensioni.","troverai riferimenti a tutti questi ambiti."),
+("a causa del mal di schiena che per qualsiasi altra ragione","a causa del mal di schiena più che per qualsiasi altra ragione"),
+("contribuire a colmare questo divario","contribuire a ridurre questo divario"),
+("riflessioni chiave che vale la pena fermarsi a metabolizzare","riflessioni chiave su cui vale la pena soffermarsi"),
+("Una classificazione clinicamente utile distingue innanzitutto","Una classificazione clinicamente utile si distingue innanzitutto"),
+("il contesto in cui si inscrivono sia il movimento","il contesto in cui sono compresi sia il movimento"),
+("ma si integrano meglio con un'attività fisica più ampia e variata.","ma risultano più efficaci se si integrano con un'attività fisica più ampia e varia."),
+("come i classici sit-up.","come i classici sit-up o crunch."),
+("Forse hai scoperto che quella risonanza","Forse hai scoperto che l'esito di quella risonanza"),
+("e indicare la supplementazione appropriata.","e indicare la supplementazione appropriata. Un integratore di vitamina D che contiene già anche la vitamina K2 ne rende più facile l'assorbimento."),
+]
