@@ -22,11 +22,12 @@
 
 /* ------------------------------------------------------------ pagine */
 @page {
-  size: 170mm 240mm;
-  margin: 22mm 17mm 21mm 21mm;
+  size: 6in 9in;
+  bleed: 0.125in;
+  margin: 19mm 15mm 19mm 19mm;
 }
 @page :left {
-  margin-left: 17mm; margin-right: 21mm;
+  margin-left: 15mm; margin-right: 19mm;
   @top-left { content: "MAL DI SCHIENA"; font: 600 6.6pt Inter; letter-spacing: 1.6pt; color: #2c6aa0;
               vertical-align: bottom; padding-bottom: 3mm; border-bottom: 0.4pt solid #c9d4e0; }
   @top-center { content: ""; border-bottom: 0.4pt solid #c9d4e0; vertical-align: bottom; padding-bottom: 3mm; }
@@ -34,7 +35,7 @@
   @bottom-left { content: counter(page); font: 700 8pt Inter; color: #17324f; vertical-align: top; padding-top: 5mm; }
 }
 @page :right {
-  margin-left: 21mm; margin-right: 17mm;
+  margin-left: 19mm; margin-right: 15mm;
   @top-right { content: string(chaptitle); white-space: nowrap; hyphens: manual; font: 600 6.6pt Inter; letter-spacing: 1.6pt; color: #2c6aa0; text-transform: uppercase;
                vertical-align: bottom; padding-bottom: 3mm; border-bottom: 0.4pt solid #c9d4e0; }
   @top-center { content: ""; border-bottom: 0.4pt solid #c9d4e0; vertical-align: bottom; padding-bottom: 3mm; }
@@ -59,7 +60,7 @@ strong { font-weight: 600; }
 
 /* ------------------------------------------------------------ frontespizio */
 .front { page: front; }
-.titlepage { break-after: page; height: 197mm; position: relative; }
+.titlepage { break-after: page; height: 190mm; position: relative; }
 .titlepage .author-top { font: 600 8pt Inter; letter-spacing: 2.4pt; text-transform: uppercase; color: #2c6aa0; padding-top: 6mm; }
 .titlepage .rule { width: 100%; height: 0; border-top: 0.5pt solid #c9d4e0; margin: 5mm 0 0; }
 .titlepage .block { position: absolute; top: 58mm; left: 0; right: 0; }
@@ -71,7 +72,7 @@ strong { font-weight: 600; }
 .titlepage .bottom .name { font: 700 12pt Inter; color: #17324f; }
 .titlepage .bottom .role { font: italic 9.4pt "Source Serif"; color: #5b6573; margin-top: 1mm; }
 
-.colophon { break-after: page; height: 197mm; position: relative; font-size: 7.8pt; line-height: 1.5; color: #5b6573; }
+.colophon { break-after: page; height: 190mm; position: relative; font-size: 7.8pt; line-height: 1.5; color: #5b6573; }
 .colophon .inner { position: absolute; bottom: 0; left: 0; right: 0; }
 .colophon p { margin: 0 0 2.6mm; text-align: left; hyphens: manual; text-indent: 0; }
 .colophon strong { color: #17324f; font-weight: 700; }
@@ -104,7 +105,7 @@ nav.toc li a::after { content: leader(" ") target-counter(attr(href), page); }
   @bottom-left { content: none; } @bottom-right { content: none; }
 }
 section.chapter { break-before: right; }
-header.opener { page: opener; height: 197mm; position: relative; color: #ffffff; break-after: page; }
+header.opener { page: opener; height: 190mm; position: relative; color: #ffffff; break-after: page; }
 header.opener .bignum { position: absolute; right: -3mm; top: -4mm; font: 900 120pt/1 "Inter Display", Inter;
                          color: #21456c; letter-spacing: -3pt; }
 header.opener .kicker { position: absolute; left: 0; top: 66mm; font: 600 8pt Inter; letter-spacing: 2.8pt; white-space: nowrap;
